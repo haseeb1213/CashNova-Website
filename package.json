@@ -1,0 +1,1 @@
+{"name":"cashnova","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vercel dev"},"dependencies":{"postgres":"^3.4.7"},"devDependencies":{"vercel":"^41.7.0"}}
