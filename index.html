@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171923"><title>CashNova — Earn Rewards</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar"><div class="brand-mark">✦</div><div><div class="brand-name">Cash<span>Nova</span></div><div class="eyebrow">YOUR REWARD SPACE</div></div><button class="avatar" id="profileAvatar">CN</button></header>
+  <main>
+    <section class="welcome"><div><p class="eyebrow">WELCOME BACK</p><h1 id="welcomeName">Hello, friend 👋</h1><p class="muted">Small actions. Real rewards.</p></div><div class="sparkle">✧</div></section>
+    <section class="balance-card"><div class="balance-top"><span>AVAILABLE BALANCE</span><span class="live-dot">● LIVE</span></div><div class="balance-value"><span id="balance">0.0000</span><small>USD</small></div><div class="balance-foot"><span id="coinBalance">0 coins</span><span>CashNova wallet</span></div></section>
+    <section class="quick-grid"><button class="quick-action" data-go="ads"><span>▶</span><b>Watch ads</b><small>Earn rewards</small></button><button class="quick-action" data-go="tasks"><span>✧</span><b>My tasks</b><small>Track activity</small></button><button class="quick-action" data-go="referrals"><span>♧</span><b>Invite friends</b><small>Grow together</small></button></section>
+    <section class="page active" id="page-home"><div class="section-heading"><div><p class="eyebrow">YOUR SPACE</p><h2>Dashboard</h2></div><span class="pill">Overview</span></div><div class="stat-grid"><article class="stat-card"><span>Ads watched</span><b id="adsWatched">0</b><small>This account</small></article><article class="stat-card"><span>Referrals</span><b id="referralCount">0</b><small>Friends invited</small></article></div><article class="panel"><div class="panel-heading"><h3>Getting started</h3><span>01 / 03</span></div><p class="muted">Explore available ads, complete tasks and build your reward balance.</p><button class="primary-btn" data-go="ads">Explore earning options <span>→</span></button></article></section>
+    <section class="page" id="page-ads"><div class="section-heading"><div><p class="eyebrow">EARN MORE</p><h2>Available ads</h2></div><span class="pill">Rewards</span></div><div id="adsList" class="stack-list"><article class="panel empty-state">Loading available ads…</article></div></section>
+    <section class="page" id="page-tasks"><div class="section-heading"><div><p class="eyebrow">YOUR ACTIVITY</p><h2>My tasks</h2></div><span class="pill">History</span></div><div id="tasksList" class="stack-list"><article class="panel empty-state">Your submitted tasks will appear here.</article></div></section>
+    <section class="page" id="page-referrals"><div class="section-heading"><div><p class="eyebrow">SHARE THE GOOD</p><h2>Invite friends</h2></div></div><article class="panel"><div class="ref-icon">♧</div><h3>Grow your circle</h3><p class="muted">Invite friends with your personal link. Referral rewards will be shown here when enabled.</p><div class="copy-row"><code id="refLink">Open CashNova in Telegram</code><button id="copyRef" class="secondary-btn">Copy</button></div></article></section>
+    <section class="page" id="page-wallet"><div class="section-heading"><div><p class="eyebrow">YOUR MONEY</p><h2>Wallet</h2></div></div><article class="panel"><p class="muted">Available balance</p><h2 class="wallet-amount" id="walletBalance">0.0000 USD</h2><button class="primary-btn" id="withdrawBtn">Request withdrawal <span>→</span></button><p class="hint">Withdrawal requests are reviewed by the CashNova team.</p></article><div id="transactionsList" class="stack-list"></div></section>
+    <section class="page" id="page-profile"><div class="section-heading"><div><p class="eyebrow">ACCOUNT</p><h2>My profile</h2></div></div><article class="panel profile-panel"><div class="profile-avatar" id="largeAvatar">CN</div><h3 id="profileName">CashNova member</h3><p class="muted" id="profileUsername">@telegram_user</p><div class="info-line"><span>Telegram ID</span><b id="telegramId">—</b></div><div class="info-line"><span>Country</span><b id="country">Not set</b></div><a class="admin-link" id="adminLink" href="/admin.html" hidden>Open admin panel ↗</a></article></section>
+  </main>
+  <nav class="bottom-nav"><button class="nav-item active" data-page="home"><span>⌂</span>Home</button><button class="nav-item" data-page="ads"><span>▶</span>Ads</button><button class="nav-item" data-page="wallet"><span>◈</span>Wallet</button><button class="nav-item" data-page="profile"><span>○</span>Profile</button></nav>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<dialog id="withdrawDialog"><form method="dialog" id="withdrawForm"><div class="dialog-head"><h3>Withdrawal request</h3><button class="close-btn" value="cancel">×</button></div><label>Amount (USD)<input name="amount" type="number" min="0.01" step="0.0001" required></label><label>Payment method<select name="method" required><option value="">Choose method</option><option>EasyPaisa</option><option>JazzCash</option><option>Bank transfer</option></select></label><label>Account name (optional)<input name="accountName" maxlength="80"></label><label>Account number / IBAN<input name="accountNumber" required maxlength="80"></label><button class="primary-btn" type="submit">Send request</button></form></dialog>
+<script src="/app.js"></script>
+</body></html>
